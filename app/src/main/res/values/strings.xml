@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">AndroidNativeTakeHomeAssignment</string>
+    
+    <!-- Hobby names -->
+    <string name="hobby_listening_to_music">Listening to Music</string>
+    <string name="hobby_watching_movies">Watching Movies</string>
+    <string name="hobby_cooking">Cooking</string>
+    <string name="hobby_reading">Reading</string>
+    <string name="hobby_traveling">Traveling</string>
+    <string name="hobby_gaming">Gaming</string>
+    <string name="hobby_social_media">Social Media</string>
+    <string name="hobby_shopping">Shopping</string>
+    <string name="hobby_watching_tv_series">Watching TV Series</string>
+    <string name="hobby_exercise_fitness">Exercise/Fitness</string>
+    <string name="hobby_photography">Photography</string>
+    <string name="hobby_spending_time_with_friends">Spending Time with Friends</string>
+    <string name="hobby_sports">Sports</string>
+    <string name="hobby_eating_out">Eating Out</string>
+    <string name="hobby_walking">Walking</string>
+    <string name="hobby_swimming">Swimming</string>
+    <string name="hobby_dancing">Dancing</string>
+    <string name="hobby_hiking">Hiking</string>
+    <string name="hobby_baking">Baking</string>
+    <string name="hobby_cycling">Cycling</string>
+    <string name="hobby_gardening">Gardening</string>
+    <string name="hobby_drawing">Drawing</string>
+    <string name="hobby_yoga">Yoga</string>
+    <string name="hobby_playing_musical_instruments">Playing Musical Instruments</string>
+    <string name="hobby_writing">Writing</string>
+    <string name="hobby_painting">Painting</string>
+    <string name="hobby_camping">Camping</string>
+    <string name="hobby_running">Running</string>
+    <string name="hobby_fishing">Fishing</string>
+    <string name="hobby_volunteering">Volunteering</string>
+    
+    <!-- Selected Hobbies Screen -->
+    <string name="loading_hobbies">Loading your hobbies…</string>
+    <string name="empty_state_title">No Hobbies Selected Yet</string>
+    <string name="empty_state_description">Start selecting your favorite hobbies to see them here. Your selections will be saved automatically.</string>
+    <string name="select_hobbies_button">Select Hobbies</string>
+    <string name="my_selected_hobbies_title">My Selected Hobbies</string>
+    <string name="add_more_button">Add More</string>
+    
+    <!-- Select Hobbies Screen -->
+    <string name="select_hobbies_title">Select Hobbies</string>
+    <string name="search_hobbies_hint">Search hobbies…</string>
+    <string name="loading_all_hobbies">Loading hobbies…</string>
+    <string name="no_hobbies_found">No hobbies found</string>
+    <string name="try_different_search">Try a different search term</string>
+    <string name="selected_by_users">Selected by %1$s users</string>
+</resources>

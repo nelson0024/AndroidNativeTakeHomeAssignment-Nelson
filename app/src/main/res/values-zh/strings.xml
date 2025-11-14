@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">AndroidNativeTakeHomeAssignment</string>
+    
+    <!-- Hobby names -->
+    <string name="hobby_listening_to_music">听音乐</string>
+    <string name="hobby_watching_movies">看电影</string>
+    <string name="hobby_cooking">烹饪</string>
+    <string name="hobby_reading">阅读</string>
+    <string name="hobby_traveling">旅行</string>
+    <string name="hobby_gaming">游戏</string>
+    <string name="hobby_social_media">社交媒体</string>
+    <string name="hobby_shopping">购物</string>
+    <string name="hobby_watching_tv_series">看电视剧</string>
+    <string name="hobby_exercise_fitness">运动/健身</string>
+    <string name="hobby_photography">摄影</string>
+    <string name="hobby_spending_time_with_friends">与朋友共度时光</string>
+    <string name="hobby_sports">体育运动</string>
+    <string name="hobby_eating_out">外出就餐</string>
+    <string name="hobby_walking">散步</string>
+    <string name="hobby_swimming">游泳</string>
+    <string name="hobby_dancing">跳舞</string>
+    <string name="hobby_hiking">徒步旅行</string>
+    <string name="hobby_baking">烘焙</string>
+    <string name="hobby_cycling">骑自行车</string>
+    <string name="hobby_gardening">园艺</string>
+    <string name="hobby_drawing">绘画</string>
+    <string name="hobby_yoga">瑜伽</string>
+    <string name="hobby_playing_musical_instruments">演奏乐器</string>
+    <string name="hobby_writing">写作</string>
+    <string name="hobby_painting">绘画</string>
+    <string name="hobby_camping">露营</string>
+    <string name="hobby_running">跑步</string>
+    <string name="hobby_fishing">钓鱼</string>
+    <string name="hobby_volunteering">志愿服务</string>
+    
+    <!-- Selected Hobbies Screen -->
+    <string name="loading_hobbies">正在加载您的爱好…</string>
+    <string name="empty_state_title">尚未选择爱好</string>
+    <string name="empty_state_description">开始选择您喜欢的爱好，在这里查看它们。您的选择将自动保存。</string>
+    <string name="select_hobbies_button">选择爱好</string>
+    <string name="my_selected_hobbies_title">我选择的爱好</string>
+    <string name="add_more_button">添加更多</string>
+    
+    <!-- Select Hobbies Screen -->
+    <string name="select_hobbies_title">选择爱好</string>
+    <string name="search_hobbies_hint">搜索爱好…</string>
+    <string name="loading_all_hobbies">正在加载爱好…</string>
+    <string name="no_hobbies_found">未找到爱好</string>
+    <string name="try_different_search">尝试不同的搜索词</string>
+    <string name="selected_by_users">已被 %1$s 位用户选择</string>
+</resources>
+
