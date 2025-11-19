@@ -48,5 +48,7 @@
     <string name="no_hobbies_found">未找到爱好</string>
     <string name="try_different_search">尝试不同的搜索词</string>
     <string name="selected_by_users">已被 %1$s 位用户选择</string>
+    <string name="save_selection_button">保存选择</string>
 </resources>
+
 

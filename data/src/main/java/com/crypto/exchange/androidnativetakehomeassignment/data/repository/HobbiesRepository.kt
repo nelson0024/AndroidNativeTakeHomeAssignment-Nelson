@@ -1,5 +1,6 @@
 package com.crypto.exchange.androidnativetakehomeassignment.data.repository
 
+import android.util.Log
 import com.crypto.exchange.androidnativetakehomeassignment.data.api.response.HobbyResponse
 import com.crypto.exchange.androidnativetakehomeassignment.data.datastore.HobbiesDataStore
 import com.crypto.exchange.androidnativetakehomeassignment.data.entity.HobbyEntity
@@ -9,6 +10,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import org.koin.core.annotation.Single
 import kotlin.random.Random
@@ -49,6 +51,29 @@ class HobbiesRepository(
         ) { hobbyNames, cache ->
             hobbyNames.mapNotNull { name -> cache[name] }
         }
+    }
+    
+    /**
+     * Expose all hobbies as a reactive Flow from the in-memory cache
+     */
+    fun getAllHobbies(): Flow<List<HobbyEntity>> {
+        return hobbyCacheFlow.map { cache ->
+            cache.values.toList()
+        }
+    }
+
+    /**
+     * Persist selected hobby names to local storage
+     */
+    suspend fun saveSelectedHobbyNames(hobbyNames: List<String>) {
+        hobbiesDataStore.saveSelectedHobbyNames(hobbyNames)
+    }
+    
+    /**
+     * Get selected hobby names as Flow
+     */
+    fun getSelectedHobbyNames(): Flow<List<String>> {
+        return hobbiesDataStore.getSelectedHobbyNames()
     }
     
     private fun getMockHobbyResponses(): PersistentList<HobbyResponse> {

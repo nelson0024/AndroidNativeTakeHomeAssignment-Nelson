@@ -41,7 +41,10 @@ class SelectedHobbiesFragment : Fragment() {
     }
     
     private fun navigateToSelectHobbies() {
-        TODO()
+        parentFragmentManager.beginTransaction()
+            .add(R.id.fragment_container, SelectHobbiesFragment())
+            .addToBackStack("select_hobbies")
+            .commit()
     }
 }
 
